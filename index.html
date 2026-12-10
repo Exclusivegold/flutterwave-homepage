@@ -70,4 +70,11 @@ footer h5{color:#fff;margin-bottom:10px}footer p{margin:6px 0}
 <div><h5>Products</h5><p>Checkout</p><p>Payouts</p><p>Invoices</p></div>
 <div><h5>Company</h5><p>About</p><p>Careers</p><p>Blog</p></div>
 <div><h5>Support</h5><p>Help center</p><p>Docs</p><p>Contact</p></div></div></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+// Supabase connection (publishable key is safe for the browser; never put the secret key here)
+const SUPABASE_URL='https://sdzbiyetimmlwmbpehqz.supabase.co';
+const SUPABASE_KEY='sb_publishable_wEDsrTMVIzJSEzQgrEKvAQ_DsUNbfLF';
+window.supabase=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
+</script>
 </body></html>
